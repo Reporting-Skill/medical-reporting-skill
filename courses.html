@@ -1,0 +1,790 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b10">
+
+<title>Courses | Medical Reporting Skill, Discharge summary maker (Take skill and do work like me work from Home )</title>
+<meta name="description" content="Explore Medical Reporting,Discharge summary maker, Medical Coding, Medical Writing, Medical Summarization and healthcare documentation training at Medical Reporting Skill.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+/* ===============================
+   COURSES PAGE
+================================ */
+
+.courses-page {
+    padding: 55px 0 80px;
+    background:
+        radial-gradient(circle at 15% 10%, rgba(14,165,233,.12), transparent 30%),
+        radial-gradient(circle at 85% 80%, rgba(34,197,94,.09), transparent 30%),
+        #080b10;
+}
+
+.courses-heading {
+    text-align: center;
+    max-width: 1050px;
+    margin: 0 auto 45px;
+    padding: 25px;
+}
+
+.courses-heading .eyebrow {
+    color: #38bdf8;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: 15px;
+}
+
+.courses-heading h1 {
+    font-family: Manrope, sans-serif;
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.2;
+    color: #fff;
+    margin: 18px 0;
+}
+
+.courses-heading h1 em {
+    color: #38bdf8;
+    font-style: normal;
+}
+
+.courses-heading p {
+    max-width: 850px;
+    margin: auto;
+    color: #cbd5e1;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.course-intro {
+    max-width: 1150px;
+    margin: 0 auto 35px;
+    padding: 25px;
+    text-align: center;
+    border: 1px solid rgba(56,189,248,.3);
+    border-radius: 20px;
+    background: rgba(15,23,42,.8);
+}
+
+.course-intro h2 {
+    color: #facc15;
+    font-size: 30px;
+    margin: 0 0 12px;
+}
+
+.course-intro p {
+    color: #e2e8f0;
+    font-size: 19px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* COURSE GRID */
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.course-card {
+    position: relative;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(56,189,248,.25);
+    background: linear-gradient(145deg, #111c2d, #080d17);
+    box-shadow: 0 12px 30px rgba(0,0,0,.3);
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity .8s ease,
+        transform .8s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.course-card.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.course-card:hover {
+    border-color: #38bdf8;
+    box-shadow: 0 18px 40px rgba(14,165,233,.16);
+    transform: translateY(-5px);
+}
+
+.course-card h3 {
+    color: #60a5fa;
+    font-family: Manrope, sans-serif;
+    font-size: 25px;
+    line-height: 1.4;
+    margin: 0 0 18px;
+}
+
+.course-card h3::before {
+    content: "✦";
+    color: #38bdf8;
+    margin-right: 12px;
+}
+
+.course-card p {
+    color: #e2e8f0;
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.course-card strong {
+    color: #38bdf8;
+}
+
+.course-card .green {
+    color: #4ade80;
+}
+
+.course-card .gold {
+    color: #facc15;
+}
+
+.course-card .pink {
+    color: #f9a8d4;
+}
+
+/* COMPANY STRIP */
+
+.company-section {
+    margin: 55px 0;
+}
+
+.company-heading {
+    text-align: center;
+    color: #facc15;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.company-strip {
+    overflow: hidden;
+    background: #101827;
+    border-top: 1px solid rgba(56,189,248,.3);
+    border-bottom: 1px solid rgba(56,189,248,.3);
+    padding: 22px 0;
+}
+
+.company-track {
+    display: flex;
+    width: max-content;
+    gap: 45px;
+    animation: companyMove 65s linear infinite;
+}
+
+.company-track span {
+    font-size: 19px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.company-strip:hover .company-track {
+    animation-play-state: paused;
+}
+
+@keyframes companyMove {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+}
+
+/* TRAINING BENEFITS */
+
+.benefits-section {
+    max-width: 1250px;
+    margin: 65px auto 0;
+    padding: 0 20px;
+}
+
+.benefits-section h2 {
+    text-align: center;
+    color: #facc15;
+    font-size: 34px;
+    margin-bottom: 30px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.benefit-item {
+    background: #111c2d;
+    border: 1px solid rgba(56,189,248,.25);
+    padding: 22px;
+    border-radius: 15px;
+    color: #e2e8f0;
+    font-size: 17px;
+    line-height: 1.7;
+    transition: .3s ease;
+}
+
+.benefit-item:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.benefit-item span {
+    color: #4ade80;
+    font-weight: 800;
+    margin-right: 8px;
+}
+
+/* MOVING POINTS */
+
+.moving-points-box {
+    max-width: 900px;
+    height: 350px;
+    overflow: hidden;
+    margin: 65px auto 0;
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid rgba(56,189,248,.35);
+    background: linear-gradient(145deg,#111c2d,#080d17);
+}
+
+.moving-points-box h2 {
+    color: #facc15;
+    text-align: center;
+    font-size: 28px;
+    margin: 0 0 20px;
+}
+
+.moving-points {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    animation: scrollBenefits 35s linear infinite;
+}
+
+.moving-points p {
+    font-size: 18px;
+    font-weight: 700;
+    color: #38bdf8;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.moving-points p:nth-child(3n+1) {
+    color: #4ade80;
+}
+
+.moving-points p:nth-child(3n+2) {
+    color: #facc15;
+}
+
+.moving-points-box:hover .moving-points {
+    animation-play-state: paused;
+}
+
+@keyframes scrollBenefits {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-50%); }
+}
+
+/* CAREER INFORMATION */
+
+.career-section {
+    max-width: 1150px;
+    margin: 65px auto 0;
+    padding: 35px;
+    border-radius: 20px;
+    background: #111c2d;
+    border: 1px solid rgba(56,189,248,.3);
+}
+
+.career-section h2 {
+    text-align: center;
+    color: #facc15;
+    font-size: 32px;
+}
+
+.career-section p {
+    color: #e2e8f0;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.career-section ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 35px;
+    padding-left: 25px;
+    color: #cbd5e1;
+}
+
+.career-section li {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* CTA */
+
+.course-cta {
+    max-width: 1050px;
+    margin: 65px auto 0;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 22px;
+    background: linear-gradient(135deg,#12314b,#10251e);
+    border: 1px solid rgba(56,189,248,.4);
+}
+
+.course-cta h2 {
+    color: #fff;
+    font-size: 34px;
+}
+
+.course-cta p {
+    color: #cbd5e1;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.course-cta a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 14px 28px;
+    border-radius: 10px;
+    color: #07111d;
+    background: #38bdf8;
+    font-weight: 800;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.course-cta a:hover {
+    background: #4ade80;
+    transform: translateY(-3px);
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, minmax(0,1fr));
+    }
+}
+
+@media(max-width:600px) {
+    .courses-page {
+        padding: 30px 0 50px;
+    }
+
+    .courses-heading {
+        padding: 15px;
+    }
+
+    .courses-heading p {
+        font-size: 17px;
+    }
+
+    .course-card {
+        padding: 23px;
+    }
+
+    .course-card h3 {
+        font-size: 22px;
+    }
+
+    .course-card p {
+        font-size: 16px;
+    }
+
+    .benefits-grid,
+    .career-section ul {
+        grid-template-columns: 1fr;
+    }
+
+    .moving-points-box {
+        height: 300px;
+        margin-left: 15px;
+        margin-right: 15px;
+    }
+
+    .career-section {
+        margin-left: 15px;
+        margin-right: 15px;
+        padding: 22px;
+    }
+
+    
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SHARED HEADER -->
+<div id="header"></div>
+
+<main class="courses-page">
+
+    <section class="courses-heading">
+        <span class="eyebrow">COURSES & LEARNING AREAS</span>
+        <h1>Explore healthcare <em>documentation skills.</em></h1>
+        <p>
+            Develop practical knowledge in Medical Reporting, Medical Coding,
+            Medical Writing and healthcare documentation through structured
+            training and practical learning.
+        </p>
+    </section>
+
+    <section class="course-intro">
+        <h2>Our Specialized Training Programs</h2>
+        <p>
+            Explore our learning areas designed for eligible students,
+            graduates, healthcare professionals and working individuals.
+            Course syllabus, duration and fees are available from our institute.
+        </p>
+    </section>
+
+    <!-- COURSE CARDS
+         Existing site.js can populate this container.
+         If site.js populates it, the cards below are not needed.
+    -->
+    <section class="wrap">
+        <div class="course-grid" id="course-cards">
+
+            <article class="course-card">
+                <h3>Medical Reporting for Home-Based Work</h3>
+                <p>
+                    Learn the fundamentals of <strong>Medical Reporting and
+                    Radiology Reporting</strong>. Understand the preparation
+                    and formatting of reports related to CT scans, MRI,
+                    ultrasound, X-rays, obstetric imaging and other
+                    healthcare documentation workflows.
+                    <br><br>
+                    Develop familiarity with clinical terminology,
+                    reporting formats, documentation standards and
+                    quality-checking processes. Training can introduce
+                    work-from-home and office-based career pathways,
+                    depending on employer requirements and qualifications.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <h3>Medical Reporting for International Workflows</h3>
+                <p>
+                    Understand international healthcare documentation
+                    workflows and reporting requirements. Learn about
+                    professional communication, structured reporting,
+                    remote collaboration and secure access to authorized
+                    healthcare systems.
+                    <br><br>
+                    Explore opportunities involving international
+                    healthcare clients, subject to applicable
+                    qualifications, experience, privacy rules and
+                    employer requirements.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <h3>Medical Writing</h3>
+                <p>
+                    Learn how to prepare and edit
+                    <strong>clinical and medical documents</strong>
+                    professionally. Understand medical terminology,
+                    healthcare content organization, document formatting
+                    and accuracy checking.
+                    <br><br>
+                    Explore medical writing and healthcare content
+                    projects that may be available in office-based
+                    or remote working environments.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <h3>Medical Summarization</h3>
+                <p>
+                    Learn how to organize large medical records into
+                    concise, meaningful and easy-to-understand summaries.
+                    Understand important medical terminology,
+                    chronological documentation and record review.
+                    <br><br>
+                    Explore documentation workflows used in hospitals,
+                    insurance-related services and healthcare
+                    administration.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <h3>What You Receive During Training</h3>
+                <p>
+                    Training support may include
+                    <strong>daily live classes</strong>, recorded sessions
+                    for revision, learning materials, PDF e-books,
+                    practical examples and guidance on reporting formats.
+                    <br><br>
+                    Students can receive career guidance, interview
+                    preparation and placement assistance according to
+                    the institute's applicable policies and available
+                    opportunities.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <h3>Medical Reporting Job Opportunities</h3>
+                <p>
+                    Explore career pathways in radiology departments,
+                    diagnostic centres, hospitals and healthcare
+                    documentation organizations.
+                    <br><br>
+                    Potential work areas include radiology documentation,
+                    hospital discharge-summary preparation, healthcare
+                    administration and authorized medical reporting
+                    support roles.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <h3>Other Healthcare Documentation Careers</h3>
+                <p>
+                    Explore related career areas such as
+                    <strong>Medical reporting, Discharge summary maker, Medical Writing,
+                    Content Writing, Healthcare Data Processing,
+                    Medical Billing, Accounts Receivable and
+                    Revenue Cycle Management.</strong>
+                    <br><br>
+                    Opportunities may exist with healthcare service
+                    providers, BPOs, KPOs, CROs and pharmaceutical
+                    organizations, depending on the role and
+                    required qualifications.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <h3>Medical Coding</h3>
+                <p>
+                    Learn the fundamentals of converting healthcare
+                    diagnoses, procedures and services into
+                    standardized medical codes.
+                    <br><br>
+                    Explore coding systems such as
+                    <strong>ICD, CPT and HCPCS</strong>, along with
+                    medical terminology, documentation review,
+                    coding guidelines and healthcare billing concepts.
+                    <br><br>
+                    Understand how accurate coding supports
+                    healthcare records, billing and insurance
+                    claim workflows.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- COMPANY NAMES STRIP -->
+    <section class="company-section">
+        <h2 class="company-heading">Healthcare Industry Organizations</h2>
+
+        <div class="company-strip">
+            <div class="company-track">
+                <span style="color:#4ade80">Apollo Hospitals</span>
+                <span style="color:#60a5fa">Pfizer</span>
+                <span style="color:#facc15">Fortis Healthcare</span>
+                <span style="color:#f9a8d4">IQVIA</span>
+                <span style="color:#2dd4bf">Cipla</span>
+                <span style="color:#a78bfa">GE Healthcare</span>
+                <span style="color:#fb7185">AIIMS</span>
+                <span style="color:#38bdf8">Novartis</span>
+                <span style="color:#4ade80">Dr Lal PathLabs</span>
+                <span style="color:#facc15">Roche</span>
+                <span style="color:#60a5fa">Max Healthcare</span>
+                <span style="color:#f9a8d4">Sun Pharma</span>
+                <span style="color:#2dd4bf">Philips Healthcare</span>
+                <span style="color:#a78bfa">Medanta</span>
+                <span style="color:#fb7185">Abbott</span>
+                <span style="color:#38bdf8">Lupin</span>
+                <span style="color:#4ade80">Siemens Healthineers</span>
+                <span style="color:#facc15">Biocon</span>
+                <span style="color:#60a5fa">Omega Healthcare</span>
+                <span style="color:#f9a8d4">Optum</span>
+
+                <!-- Duplicate sequence for continuous movement -->
+                <span style="color:#4ade80">Apollo Hospitals</span>
+                <span style="color:#60a5fa">Pfizer</span>
+                <span style="color:#facc15">Fortis Healthcare</span>
+                <span style="color:#f9a8d4">IQVIA</span>
+                <span style="color:#2dd4bf">Cipla</span>
+                <span style="color:#a78bfa">GE Healthcare</span>
+                <span style="color:#fb7185">AIIMS</span>
+                <span style="color:#38bdf8">Novartis</span>
+                <span style="color:#4ade80">Dr Lal PathLabs</span>
+                <span style="color:#facc15">Roche</span>
+                <span style="color:#60a5fa">Max Healthcare</span>
+                <span style="color:#f9a8d4">Sun Pharma</span>
+                <span style="color:#2dd4bf">Philips Healthcare</span>
+                <span style="color:#a78bfa">Medanta</span>
+                <span style="color:#fb7185">Abbott</span>
+                <span style="color:#38bdf8">Lupin</span>
+                <span style="color:#4ade80">Siemens Healthineers</span>
+                <span style="color:#facc15">Biocon</span>
+                <span style="color:#60a5fa">Omega Healthcare</span>
+                <span style="color:#f9a8d4">Optum</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRAINING BENEFITS -->
+    <section class="benefits-section">
+        <h2>Why Learn With Medical Reporting Skill?</h2>
+
+        <div class="benefits-grid">
+            <div class="benefit-item"><span>✔</span>Structured training in medical reporting concepts.</div>
+            <div class="benefit-item"><span>✔</span>Work-from-home and office career guidance.</div>
+            <div class="benefit-item"><span>✔</span>Practical examples and reporting-format learning.</div>
+            <div class="benefit-item"><span>✔</span>Experienced trainers and guided learning.</div>
+            <div class="benefit-item"><span>✔</span>Flexible learning support for eligible learners.</div>
+            <div class="benefit-item"><span>✔</span>Recorded sessions for revision.</div>
+            <div class="benefit-item"><span>✔</span>PDF learning materials and e-books.</div>
+            <div class="benefit-item"><span>✔</span>Interview preparation and career guidance.</div>
+            <div class="benefit-item"><span>✔</span>Placement assistance subject to available openings.</div>
+        </div>
+    </section>
+
+    <!-- MOVING BENEFITS -->
+    <section class="moving-points-box">
+        <h2>Our Training Highlights</h2>
+
+        <div class="moving-points">
+            <p>✔ Medical Reporting and Medical Coding learning.</p>
+            <p>✔ Work-from-home and office career guidance.</p>
+            <p>✔ Practical medical documentation examples.</p>
+            <p>✔ Industry-focused training concepts.</p>
+            <p>✔ Recorded sessions for revision.</p>
+            <p>✔ E-books and structured learning materials.</p>
+            <p>✔ Flexible learning support.</p>
+            <p>✔ Career guidance and placement assistance.</p>
+            <p>✔ Medical writing concepts.</p>
+            <p>✔ Learn about healthcare documentation tools and workflows.</p>
+
+            <!-- Repeated for continuous animation -->
+            <p>✔ Medical Reporting, Discharge summary maker and Medical Coding learning.</p>
+            <p>✔ Work-from-home and office career guidance.</p>
+            <p>✔ Practical medical documentation examples.</p>
+            <p>✔ Industry-focused training concepts.</p>
+            <p>✔ Recorded sessions for revision.</p>
+            <p>✔ E-books and structured learning materials.</p>
+            <p>✔ Flexible learning support.</p>
+            <p>✔ Career guidance and placement assistance.</p>
+            <p>✔ Medical writing concepts.</p>
+            <p>✔ Learn about healthcare documentation tools and workflows.</p>
+        </div>
+    </section>
+
+    <!-- CAREER OPPORTUNITIES -->
+    <section class="career-section">
+        <h2>Explore Healthcare Career Areas</h2>
+
+        <p>
+            Medical Reporting and Medical Coding training can help learners
+            understand several healthcare documentation and administrative
+            career areas. Actual job responsibilities and eligibility
+            depend on the employer, role, qualifications and applicable
+            professional requirements.
+        </p>
+
+        <ul>
+            <li>Radiology documentation support</li>
+            <li>Hospital documentation</li>
+            <li>Discharge-summary preparation</li>
+            <li>Medical coding</li>
+            <li>Medical writing</li>
+            <li>Healthcare data processing</li>
+            <li>Medical billing and AR</li>
+            <li>Healthcare BPO and KPO</li>
+            <li>Clinical research organizations</li>
+            <li>Pharmaceutical documentation</li>
+            <li>Healthcare administration</li>
+        </ul>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section class="course-cta">
+        <h2>Start Learning With Us</h2>
+        <p>
+            Contact Medical Reporting Skill to know about course syllabus,
+            eligibility, training duration, fees and available batches.
+            Online and offline training options are available.
+        </p>
+
+        <a href="contact.html">Contact Us About Courses</a>
+    </section>
+
+</main>
+
+<!-- SHARED FOOTER -->
+<div id="footer"></div>
+
+
+
+
+
+
+<!-- EXISTING SITE SCRIPTS -->
+<script src="assets/js/photos.js"></script>
+<script src="assets/js/site.js"></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    /* COURSE CARD ANIMATION */
+    const cards = document.querySelectorAll(".course-card");
+
+    if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(function(entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("show");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        cards.forEach(function(card) {
+            observer.observe(card);
+        });
+    } else {
+        cards.forEach(function(card) {
+            card.classList.add("show");
+        });
+    }
+
+
+
+});
+</script>
+
+</body>
+</html>

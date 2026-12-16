@@ -1,0 +1,759 @@
+```html
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b10">
+
+<title>Eligibility | Medical Reporting Skill</title>
+
+<meta name="description" content="Explore eligibility for Medical Reporting Skill and Medical Coding training. Open to learners from medical, science and other educational backgrounds.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<style>
+
+/* ==================================
+   ELIGIBILITY PAGE
+================================== */
+
+.eligibility-hero {
+    padding: 65px 0 35px;
+}
+
+.eligibility-hero h1 {
+    max-width: 950px;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.15;
+}
+
+.eligibility-hero p {
+    max-width: 850px;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.eligibility-section {
+    padding: 35px 0 75px;
+}
+
+.eligibility-section-heading {
+    margin-bottom: 35px;
+}
+
+.eligibility-section-heading h2 {
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.25;
+}
+
+.eligibility-section-heading p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 850px;
+}
+
+.eligibility-layout {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.eligibility-photo {
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+    max-height: 650px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: 0 18px 45px rgba(0,0,0,.35);
+}
+
+.eligibility-list {
+    display: grid;
+    gap: 17px;
+}
+
+.eligibility-item {
+    position: relative;
+    padding: 23px 25px;
+    border-radius: 15px;
+    background: linear-gradient(135deg, rgba(30,41,59,.92), rgba(15,23,42,.95));
+    border: 1px solid rgba(96,165,250,.25);
+    box-shadow: 0 8px 25px rgba(0,0,0,.22);
+    color: #e5edff;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.75;
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity .7s ease,
+        transform .7s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.eligibility-item.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.eligibility-item:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 15px 35px rgba(14,165,233,.15);
+}
+
+.eligibility-item::before {
+    content: "✓";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 29px;
+    height: 29px;
+    margin-right: 12px;
+    border-radius: 50%;
+    background: rgba(34,197,94,.16);
+    color: #4ade80;
+    font-weight: 900;
+}
+
+/* CAREER SECTION */
+
+.career-section {
+    padding: 70px 0;
+    background: linear-gradient(180deg, rgba(15,23,42,.35), rgba(8,11,16,.1));
+}
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 20px;
+}
+
+.career-card {
+    padding: 27px;
+    border-radius: 17px;
+    background: rgba(17,24,39,.88);
+    border: 1px solid rgba(96,165,250,.22);
+    color: #e5edff;
+    box-shadow: 0 10px 30px rgba(0,0,0,.22);
+    opacity: 0;
+    transform: translateX(25px);
+    transition:
+        opacity .7s ease,
+        transform .7s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.career-card.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.career-card:hover {
+    border-color: #22c55e;
+    box-shadow: 0 15px 35px rgba(34,197,94,.12);
+    transform: translateY(-4px);
+}
+
+.career-card h3 {
+    font-size: 23px;
+    margin: 0 0 12px;
+    color: #7dd3fc;
+}
+
+.career-card p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0;
+    color: #dbeafe;
+}
+
+.career-note {
+    margin-top: 35px;
+    padding: 25px;
+    border-radius: 16px;
+    background: rgba(34,197,94,.08);
+    border: 1px solid rgba(34,197,94,.3);
+    color: #d1fae5;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* LEARNING REQUIREMENTS */
+
+.requirements-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0,1fr));
+    gap: 20px;
+}
+
+.requirement-card {
+    padding: 27px;
+    border-radius: 16px;
+    background: rgba(30,41,59,.75);
+    border: 1px solid rgba(148,163,184,.2);
+    text-align: center;
+}
+
+.requirement-card .requirement-icon {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.requirement-card h3 {
+    color: #7dd3fc;
+    font-size: 21px;
+    margin: 0 0 10px;
+}
+
+.requirement-card p {
+    color: #dbeafe;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* CONTACT CTA */
+
+.eligibility-cta {
+    margin: 65px auto;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 22px;
+    background: linear-gradient(135deg, rgba(30,64,175,.25), rgba(6,182,212,.12));
+    border: 1px solid rgba(96,165,250,.3);
+}
+
+.eligibility-cta h2 {
+    font-size: clamp(28px,4vw,42px);
+    color: #f8fafc;
+}
+
+.eligibility-cta p {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #dbeafe;
+    max-width: 750px;
+    margin: 15px auto 25px;
+}
+
+.eligibility-cta a {
+    display: inline-block;
+    padding: 15px 27px;
+    border-radius: 10px;
+    background: linear-gradient(135deg,#2563eb,#0891b2);
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.eligibility-cta a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(37,99,235,.35);
+}
+
+/* MOBILE */
+
+@media(max-width:900px) {
+    .eligibility-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .eligibility-photo {
+        min-height: 300px;
+        max-height: 450px;
+    }
+
+    .requirements-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+}
+
+@media(max-width:600px) {
+    .eligibility-hero {
+        padding-top: 40px;
+    }
+
+    .eligibility-item {
+        padding: 19px;
+        font-size: 16px;
+    }
+
+    .career-grid,
+    .requirements-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .career-card {
+        padding: 22px;
+    }
+
+    .eligibility-cta {
+        padding: 30px 20px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<main>
+
+<!-- PAGE INTRODUCTION -->
+
+<section class="page-title wrap eligibility-hero">
+
+    <span class="eyebrow">ELIGIBILITY & CAREER GUIDANCE</span>
+
+    <h1>
+        Your background.
+        <em>Your opportunity to learn.</em>
+    </h1>
+
+    <p>
+        Medical Reporting Skill welcomes learners from different educational
+        backgrounds who are interested in healthcare documentation,
+        medical reporting and medical coding.
+        Course-specific eligibility may vary.
+    </p>
+
+</section>
+
+
+<!-- ELIGIBILITY SECTION -->
+
+<section class="section wrap eligibility-section">
+
+    <div class="eligibility-section-heading">
+
+        <h2>
+            Who can apply for
+            <em>our training programmes?</em>
+        </h2>
+
+        <p>
+            Whether you are a student, graduate, healthcare professional
+            or working individual, you can contact us to understand
+            which programme is appropriate for your educational background.
+        </p>
+
+    </div>
+
+    <div class="eligibility-layout">
+
+        <div class="eligibility-list">
+
+            <div class="eligibility-item">
+                Graduates in life sciences, including B.Sc., M.Sc.,
+                biotechnology and other allied science subjects.
+            </div>
+
+            <div class="eligibility-item">
+                Pharmacy backgrounds such as B.Pharm, M.Pharm
+                and Pharm.D.
+            </div>
+
+            <div class="eligibility-item">
+                Medical backgrounds including MBBS and other
+                relevant healthcare qualifications.
+            </div>
+
+            <div class="eligibility-item">
+                Nursing and paramedical backgrounds such as
+                B.Sc. Nursing, BMLT, B.Sc. MLT and DMLT.
+            </div>
+
+            <div class="eligibility-item">
+                Laboratory, pathology and diagnostic-related
+                educational backgrounds.
+            </div>
+
+            <div class="eligibility-item">
+                Physical sciences, mathematical sciences,
+                environmental sciences and computer-related degrees.
+            </div>
+
+            <div class="eligibility-item">
+                Graduates from other educational streams who
+                are interested in healthcare documentation.
+            </div>
+
+            <div class="eligibility-item">
+                Freshers, experienced professionals, students
+                and working individuals.
+            </div>
+
+            <div class="eligibility-item">
+                Learners with basic computer knowledge who are
+                willing to develop new professional skills.
+            </div>
+
+            <div class="eligibility-item">
+                Candidates who want to improve their spoken
+                and written communication skills.
+            </div>
+
+        </div>
+
+        <img
+            class="eligibility-photo"
+            src="https://images.unsplash.com/photo-1762341107847-d4d75c6da8c6?auto=format&fit=crop&w=1800&q=85"
+            alt="Professional computer-based learning workspace"
+            loading="lazy"
+        >
+
+    </div>
+
+</section>
+
+
+<!-- CAREER OPPORTUNITIES -->
+
+<section class="career-section">
+
+    <div class="wrap">
+
+        <div class="eligibility-section-heading">
+
+            <span class="eyebrow">CAREER POSSIBILITIES</span>
+
+            <h2>
+                Where can these skills
+                <em>be useful?</em>
+            </h2>
+
+            <p>
+                Medical reporting and medical coding knowledge can
+                be relevant to several healthcare and healthcare-support
+                workplaces. Actual roles depend on qualifications,
+                experience and employer requirements.
+            </p>
+
+        </div>
+
+        <div class="career-grid">
+
+            <article class="career-card">
+                <h3>Hospital Documentation</h3>
+                <p>
+                    Hospital documentation departments, discharge
+                    summary support, medical records and healthcare
+                    administration.
+                </p>
+            </article>
+
+            <article class="career-card">
+                <h3>Radiology & Diagnostic Centres</h3>
+                <p>
+                    Radiology documentation support, diagnostic
+                    centres, imaging departments and reporting
+                    coordination.
+                </p>
+            </article>
+
+            <article class="career-card">
+                <h3>Medical Coding Companies</h3>
+                <p>
+                    Medical coding, healthcare documentation,
+                    coding support and revenue-cycle-related roles.
+                </p>
+            </article>
+
+            <article class="career-card">
+                <h3>Corporate & Multispecialty Hospitals</h3>
+                <p>
+                    Healthcare documentation and administrative
+                    support departments in hospitals and healthcare groups.
+                </p>
+            </article>
+
+            <article class="career-card">
+                <h3>Medical Billing & Insurance</h3>
+                <p>
+                    Medical billing companies, health insurance
+                    organisations, TPAs and related healthcare services.
+                </p>
+            </article>
+
+            <article class="career-card">
+                <h3>Pharmaceutical & Research Organisations</h3>
+                <p>
+                    Relevant documentation-support opportunities
+                    in pharmaceutical companies, clinical research
+                    organisations and medical-device companies.
+                </p>
+            </article>
+
+            <article class="career-card">
+                <h3>Healthcare BPO & KPO</h3>
+                <p>
+                    Healthcare process support, documentation
+                    coordination and related information-management roles.
+                </p>
+            </article>
+
+            <article class="career-card">
+                <h3>Remote, Hybrid & Office Work</h3>
+                <p>
+                    Depending on the employer and position,
+                    some healthcare documentation roles may offer
+                    remote, hybrid or office-based working arrangements.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="career-note">
+            <strong>Important career information:</strong>
+            Completing a training programme does not automatically
+            guarantee employment or a particular salary. Job availability,
+            remote-work options and selection depend on employer
+            requirements, skills, qualifications and interview performance.
+            We can provide training guidance and information about
+            relevant opportunities.
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- BASIC LEARNING REQUIREMENTS -->
+
+<section class="section wrap">
+
+    <div class="eligibility-section-heading">
+
+        <span class="eyebrow">LEARNING REQUIREMENTS</span>
+
+        <h2>
+            What do you need to
+            <em>get started?</em>
+        </h2>
+
+        <p>
+            Basic computer familiarity and a willingness to learn
+            will help you get started with computer-based training.
+        </p>
+
+    </div>
+
+    <div class="requirements-grid">
+
+        <article class="requirement-card">
+            <div class="requirement-icon">💻</div>
+            <h3>Computer or Laptop</h3>
+            <p>
+                Access to a computer or laptop for practical
+                learning and documentation exercises.
+            </p>
+        </article>
+
+        <article class="requirement-card">
+            <div class="requirement-icon">🌐</div>
+            <h3>Internet Connection</h3>
+            <p>
+                A stable internet connection for online classes,
+                learning resources and communication.
+            </p>
+        </article>
+
+        <article class="requirement-card">
+            <div class="requirement-icon">📚</div>
+            <h3>Willingness to Learn</h3>
+            <p>
+                Interest in healthcare, accuracy, documentation
+                and developing new professional skills.
+            </p>
+        </article>
+
+        <article class="requirement-card">
+            <div class="requirement-icon">🧑‍💻</div>
+            <h3>Basic Computer Knowledge</h3>
+            <p>
+                Familiarity with typing, files, documents
+                and everyday computer operations.
+            </p>
+        </article>
+
+        <article class="requirement-card">
+            <div class="requirement-icon">🗣️</div>
+            <h3>Communication</h3>
+            <p>
+                A willingness to improve reading, writing
+                and communication skills.
+            </p>
+        </article>
+
+        <article class="requirement-card">
+            <div class="requirement-icon">🎯</div>
+            <h3>Practice & Accuracy</h3>
+            <p>
+                Regular practice and attention to detail
+                while learning healthcare documentation.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- TRAINING MODE -->
+
+<section class="section wrap">
+
+    <div class="eligibility-section-heading">
+
+        <span class="eyebrow">TRAINING OPTIONS</span>
+
+        <h2>
+            Learn through
+            <em>online or offline training.</em>
+        </h2>
+
+        <p>
+            Training mode and availability can be discussed
+            with the institute before enrolment.
+        </p>
+
+    </div>
+
+    <div class="career-grid">
+
+        <article class="career-card">
+            <h3>Online Training</h3>
+            <p>
+                Online learning sessions with guidance through
+                Google Meet and screen sharing, subject to
+                the institute's current schedule.
+            </p>
+        </article>
+
+        <article class="career-card">
+            <h3>Offline Training</h3>
+            <p>
+                Contact the institute to confirm current
+                offline training availability, location,
+                schedule and course details.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="wrap">
+
+    <div class="eligibility-cta">
+
+        <span class="eyebrow">TAKE THE NEXT STEP</span>
+
+        <h2>Not sure which course is right for you?</h2>
+
+        <p>
+            Contact Medical Reporting Skill. Share your educational
+            background and interests so the team can guide you
+            about suitable training programmes, eligibility,
+            syllabus and duration.
+        </p>
+
+        <a href="https://wa.me/918871866088?text=Hello%2C%20I%20want%20to%20know%20about%20course%20eligibility."
+           target="_blank"
+           rel="noopener">
+            Enquire on WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<div id="footer"></div>
+
+
+<!-- SHARED WEBSITE SCRIPTS -->
+
+<script src="assets/js/photos.js"></script>
+<script src="assets/js/site.js"></script>
+
+
+<!-- ELIGIBILITY ANIMATIONS -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const animatedItems = document.querySelectorAll(
+        ".eligibility-item, .career-card"
+    );
+
+    if ("IntersectionObserver" in window) {
+
+        const observer = new IntersectionObserver(function(entries) {
+
+            entries.forEach(function(entry) {
+
+                if (entry.isIntersecting) {
+
+                    entry.target.classList.add("show");
+
+                    observer.unobserve(entry.target);
+
+                }
+
+            });
+
+        }, {
+            threshold: 0.12
+        });
+
+        animatedItems.forEach(function(item) {
+            observer.observe(item);
+        });
+
+    } else {
+
+        animatedItems.forEach(function(item) {
+            item.classList.add("show");
+        });
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
+```
