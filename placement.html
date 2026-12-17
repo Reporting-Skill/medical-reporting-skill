@@ -187,25 +187,6 @@
       margin: 0;
     }
 
-.placement-note {
-  padding: 22px 25px;
-  border-radius: 16px;
-  background: rgba(255,190,100,.08);
-  border: 1px solid rgba(255,190,100,.25);
-  color: #e8d6b9 !important;
-  -webkit-text-fill-color: #e8d6b9;
-  font-size: 15px;
-  line-height: 1.8;
-  margin-top: 30px;
-}
-
-.placement-note strong,
-.placement-note p,
-.placement-note span {
-  color: #e8d6b9 !important;
-  -webkit-text-fill-color: #e8d6b9;
-}
-
     
     .placement-cta {
       text-align: center;
@@ -314,27 +295,27 @@
       }
     }
 
+/* PLACEMENT NOTE - FORCE TEXT AND BACKGROUND COLORS */
 
-/* FORCE PLACEMENT NOTE TEXT COLORS */
-
-html body .placement-page .placement-note {
-    background-color: #29251e !important;
-    background-image: none !important;
+html body main.placement-page div.placement-note {
+    background: #29251e !important;
     color: #e8d6b9 !important;
     -webkit-text-fill-color: #e8d6b9 !important;
+    border: 1px solid #8a704e !important;
+    padding: 22px 25px !important;
+    border-radius: 16px !important;
     font-size: 15px !important;
     line-height: 1.8 !important;
+    margin-top: 30px !important;
 }
 
-html body .placement-page .placement-note strong,
-html body .placement-page .placement-note p,
-html body .placement-page .placement-note span,
-html body .placement-page .placement-note em,
-html body .placement-page .placement-note b {
+html body main.placement-page div.placement-note *,
+html body main.placement-page div.placement-note strong {
     color: #e8d6b9 !important;
     -webkit-text-fill-color: #e8d6b9 !important;
+    background: transparent !important;
 }
-    
+
   </style>
 </head>
 
