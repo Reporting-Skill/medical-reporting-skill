@@ -515,3 +515,28 @@ textarea { min-height: 150px; }
         min-height: 65px !important;
     }
 }
+
+
+
+
+
+
+/* PLACEMENT PAGE - NOTE BOX TEXT COLORS */
+
+.placement-page .placement-note {
+    background-color: #29251e !important;
+    border: 1px solid #8a704e !important;
+    color: #e8d6b9 !important;
+    -webkit-text-fill-color: #e8d6b9 !important;
+    padding: 22px 25px;
+    border-radius: 16px;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 30px;
+}
+
+.placement-page .placement-note,
+.placement-page .placement-note * {
+    color: #e8d6b9 !important;
+    -webkit-text-fill-color: #e8d6b9 !important;
+}
