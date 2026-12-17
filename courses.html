@@ -468,6 +468,31 @@
         transition-duration: .01ms !important;
     }
 }
+
+
+   .footer-slider {
+    position: relative;
+    width: min(1000px, 92%);
+    height: 400px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #020617;
+}
+
+.footer-slider img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.footer-slider img.active {
+    opacity: 1;
+}
 </style>
 </head>
 
@@ -776,27 +801,52 @@
 
 
 <!-- FOOTER SLIDESHOW -->
-<div class="footer-slider" aria-label="Training and learning photographs">
-    <img src="image21.jpg" alt="Healthcare training" class="active">
-    <img src="image22.jpg" alt="Medical documentation training">
-    <img src="image23.jpg" alt="Healthcare professionals">
-    <img src="image24.jpg" alt="Computer-based medical work">
-    <img src="image25.jpg" alt="Medical reporting work">
-    <img src="image26.jpg" alt="Healthcare learning">
-    <img src="image27.jpg" alt="Professional training">
-    <img src="image28.jpg" alt="Medical coding learning">
-    <img src="image29.jpg" alt="Hospital documentation">
-    <img src="image30.jpg" alt="Healthcare office work">
-    <img src="image31.jpg" alt="Medical reporting practice">
-    <img src="image32.jpg" alt="Healthcare professionals at work">
-    <img src="image33.jpg" alt="Medical training session">
-    <img src="image34.jpg" alt="Medical documentation">
-    <img src="image35.jpg" alt="Professional learning">
-    <img src="image36.jpg" alt="Healthcare computer work">
-    <img src="image37.jpg" alt="Medical reporting">
-    <img src="image38.jpg" alt="Healthcare administration">
-    <img src="image39.jpg" alt="Medical coding">
-    <img src="image40.jpg" alt="Healthcare training">
+
+<!-- 21 HEALTHCARE IMAGES SLIDESHOW -->
+<div class="footer-slider">
+
+    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200" alt="Medical professionals" class="active">
+
+    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200" alt="Healthcare professional">
+
+    <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=1200" alt="Doctor at work">
+
+    <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=1200" alt="Healthcare team">
+
+    <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200" alt="Hospital professionals">
+
+    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200" alt="Medical technology">
+
+    <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=1200" alt="Medical consultation">
+
+    <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=1200" alt="Medical research">
+
+    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1200" alt="Professional at computer">
+
+    <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=1200" alt="Hospital environment">
+
+    <img src="https://images.unsplash.com/photo-1576091160291-8e4e6d4e1a9b?w=1200" alt="Healthcare work">
+
+    <img src="https://images.unsplash.com/photo-1579684453423-f84349ef60b0?w=1200" alt="Medical professional">
+
+    <img src="https://images.unsplash.com/photo-1581056771107-24ca5f033842?w=1200" alt="Medical equipment">
+
+    <img src="https://images.unsplash.com/photo-1583911860205-72f8ac8ddcbe?w=1200" alt="Healthcare documentation">
+
+    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200" alt="Healthcare training">
+
+    <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=1200" alt="Medical workplace">
+
+    <img src="https://images.unsplash.com/photo-1580281657527-47f249e8f4df?w=1200" alt="Medical consultation">
+
+    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=1200" alt="Doctor and healthcare">
+
+    <img src="https://images.unsplash.com/photo-1576091160501-bbe57469278b?w=1200" alt="Medical learning">
+
+    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1200" alt="Medical technology training">
+
+    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200" alt="Healthcare professionals at work">
+
 </div>
 
    <!-- SHARED FOOTER -->
