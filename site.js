@@ -85,7 +85,19 @@ document.getElementById('footer').innerHTML=`
 
 const menu=document.getElementById('menu'),navEl=document.getElementById('nav');menu.addEventListener('click',()=>{let o=navEl.classList.toggle('open');menu.setAttribute('aria-expanded',String(o));menu.textContent=o?'×':'☰'});
 const courses=[['Medical Reporting','Structured medical reports, diagnostic documentation and discharge summaries.'],['Medical Coding','Introduction to diagnosis and procedure coding concepts.'],['Medical Data Executive','Healthcare Documenting, terminology and accurate documentation.'],['Medical Summarizer','Organising health records into concise structured summaries.'],['Medical Writing','Clear healthcare content and professional medical documents.'],['Hospital Documentation','Patient histories, records and discharge-summary workflows.']];
-const grid=document.getElementById('course-cards');if(grid)grid.innerHTML=courses.map((c,i)=>`<article class="course-card"><div class="course-number">0${i+1}</div><h3>${c[0]}</h3><p>${c[1]}</p><a href="contact.html">Ask about this course ↗</a></article>`).join('');
+const grid = document.getElementById('course-cards');
+
+if (grid && grid.children.length === 0) {
+    grid.innerHTML = courses.map((c, i) => `
+        <article class="course-card">
+            <div class="course-number">0${i + 1}</div>
+            <h3>${c[0]}</h3>
+            <p>${c[1]}</p>
+            <a href="contact.html">Ask about this course ↗</a>
+        </article>
+    `).join('');
+}
+
 const form=document.getElementById('enquiry');if(form)form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form);const text=encodeURIComponent(`MEDICAL REPORTING SKILL - WEBSITE ENQUIRY\nName: ${d.get('name')}\nEmail: ${d.get('email')||'Not provided'}\nPhone: ${d.get('phone')||'Not provided'}\nInterested in: ${d.get('interest')}\nMessage: ${d.get('message')}`);const status=document.getElementById('form-status');status.textContent='WhatsApp is opening with your enquiry. Review the message and press Send.';const waLink=`${WA_URL}?text=${text}`;const opened=window.open(waLink,'_blank');if(!opened){window.location.assign(waLink);}});
 // Slideshow: page-specific stock-photo collection, five-second interval, soft fade, keyboard and button controls.
 // Add the same large workplace slideshow to every page, not only the Gallery page.
