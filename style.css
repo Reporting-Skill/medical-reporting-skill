@@ -518,14 +518,13 @@ textarea { min-height: 150px; }
 
 
 
-
-/* PLACEMENT PAGE - NOTE BOX TEXT COLORS */
+/* PLACEMENT PAGE - CAREER CLARIFICATION NOTE */
 
 .placement-page .placement-note {
-    background-color: #29251e !important;
-    border: 1px solid #8a704e !important;
-    color: #e8d6b9 !important;
-    -webkit-text-fill-color: #e8d6b9 !important;
+    background: #0D1F20 !important;
+    border: 1px solid #24534B !important;
+    color: #CFF4EA !important;
+    -webkit-text-fill-color: #CFF4EA !important;
     padding: 22px 25px;
     border-radius: 16px;
     font-size: 15px;
@@ -535,6 +534,6 @@ textarea { min-height: 150px; }
 
 .placement-page .placement-note,
 .placement-page .placement-note * {
-    color: #e8d6b9 !important;
-    -webkit-text-fill-color: #e8d6b9 !important;
+    color: #CFF4EA !important;
+    -webkit-text-fill-color: #CFF4EA !important;
 }
