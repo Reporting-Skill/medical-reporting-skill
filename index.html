@@ -421,15 +421,15 @@
 
 <section class="stats wrap">
     <div>
-        <b>18+</b>
+        <b class="stat-number" data-target="18" data-suffix="+">18+</b>
         <span>Years of experience</span>
     </div>
     <div>
-        <b>5,000+</b>
+         <b class="stat-number" data-target="5000" data-suffix="+">5,000+</b>
         <span>Learners</span>
     </div>
     <div>
-        <b>2000+</b>
+        <b class="stat-number" data-target="2000" data-suffix="+">2000+</b>
         <span>Hiring organisations with unlimited Doctors/ Unlimited Clients from ABROAD &amp; inside INDIA</span>
     </div>
     <div>
@@ -729,5 +729,69 @@ document.addEventListener("DOMContentLoaded", function () {
 <script src="photos.js"></script>
 <script src="site.js"></script>
 
+
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const counters = document.querySelectorAll(".stat-number");
+
+    const observer = new IntersectionObserver(function(entries) {
+
+        entries.forEach(function(entry) {
+
+            if (entry.isIntersecting) {
+
+                const counter = entry.target;
+
+                if (counter.dataset.animated === "true") return;
+
+                counter.dataset.animated = "true";
+
+                const target = Number(counter.dataset.target);
+                const suffix = counter.dataset.suffix || "";
+                const duration = 2000;
+                const startTime = performance.now();
+
+                function updateCounter(currentTime) {
+
+                    const progress = Math.min(
+                        (currentTime - startTime) / duration,
+                        1
+                    );
+
+                    const easedProgress = 1 - Math.pow(1 - progress, 3);
+
+                    const currentValue = Math.floor(
+                        target * easedProgress
+                    );
+
+                    counter.textContent =
+                        currentValue.toLocaleString("en-IN") + suffix;
+
+                    if (progress < 1) {
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent =
+                            target.toLocaleString("en-IN") + suffix;
+                    }
+                }
+
+                requestAnimationFrame(updateCounter);
+
+                observer.unobserve(counter);
+            }
+
+        });
+
+    }, {
+        threshold: 0.5
+    });
+
+    counters.forEach(function(counter) {
+        observer.observe(counter);
+    });
+
+});
+</script>
 </body>
 </html>
