@@ -537,3 +537,49 @@ textarea { min-height: 150px; }
     color: #CFF4EA !important;
     -webkit-text-fill-color: #CFF4EA !important;
 }
+
+
+
+
+/* =====================================
+   ACTIVE HEADER NAVIGATION HIGHLIGHT
+===================================== */
+
+.nav nav a.active {
+    color: #70dfc3 !important;
+    background: rgba(112, 223, 195, 0.13);
+    border-bottom: 3px solid #70dfc3;
+    border-radius: 7px 7px 0 0;
+    padding: 9px 12px;
+    font-weight: 900;
+    box-shadow: 0 4px 15px rgba(112, 223, 195, 0.08);
+}
+
+/* Smooth navigation transition */
+
+.nav nav a {
+    transition:
+        color .25s ease,
+        background .25s ease,
+        border-color .25s ease;
+}
+
+/* Hover effect */
+
+.nav nav a:hover {
+    color: #70dfc3 !important;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 760px) {
+
+    .nav nav a.active {
+        background: rgba(112, 223, 195, 0.13);
+        border-left: 4px solid #70dfc3;
+        border-bottom: none;
+        border-radius: 7px;
+        padding: 11px 14px;
+    }
+
+}
