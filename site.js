@@ -143,7 +143,7 @@ const img=document.getElementById('slide-image');if(img){const photos=window.wor
 
     const youtubeButton = document.createElement("a");
 
-    youtubeButton.href = "YOUR_YOUTUBE_CHANNEL_LINK";
+    youtubeButton.href = "https://www.youtube.com/@ReportingSkill";
     youtubeButton.className = "youtube-float";
     youtubeButton.target = "_blank";
     youtubeButton.rel = "noopener noreferrer";
