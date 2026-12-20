@@ -92,10 +92,6 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
 
 document.getElementById('footer').innerHTML=`
 <footer class="footer">
-
-
-document.getElementById('footer').innerHTML=`
-<footer class="footer">
   <div class="wrap footer-grid">
 
     <div>
