@@ -31,7 +31,63 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
     </section>`);
 }
 
-/* PASTE THE COMPLETE YOUTUBE CHANNEL BANNER CODE HERE */
+
+/* YOUTUBE CHANNEL BANNER - SHOW ON EVERY PAGE */
+
+(function () {
+
+    if (document.getElementById('youtube-channel-banner')) return;
+
+    const youtubeURL = 'https://www.youtube.com/@ReportingSkill';
+
+    const banner = `
+    <section class="youtube-channel-banner wrap"
+             id="youtube-channel-banner">
+
+        <div class="youtube-banner-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="white" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2A31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/>
+            </svg>
+        </div>
+
+        <div class="youtube-banner-content">
+            <span class="youtube-banner-label">
+                OUR OFFICIAL YOUTUBE CHANNEL
+            </span>
+
+            <h2>MEDICAL REPORTING SKILL</h2>
+
+            <p>
+                Learn Medical Reporting, Medical Coding,
+                Discharge Summary Making and Healthcare Documentation.
+            </p>
+
+            <a href="${youtubeURL}"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="youtube-channel-link">
+                ${youtubeURL} ↗
+            </a>
+        </div>
+
+        <a href="${youtubeURL}"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="youtube-subscribe-btn">
+            ▶ VISIT & SUBSCRIBE
+        </a>
+
+    </section>
+    `;
+
+    const masthead = document.getElementById('workplace-masthead');
+
+    if (masthead) {
+        masthead.insertAdjacentHTML('afterend', banner);
+    }
+
+})();
+
 
 
 document.getElementById('footer').innerHTML=`
