@@ -18,7 +18,7 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
       <img id="masthead-photo" alt="Healthcare documentation professional working at a computer">
       <div class="masthead-overlay"></div>
       <div class="masthead-copy">
-        <span>MEDICAL REPORTING SKILL, DISCHARGE SUMMARY MAKER (Take skill & do work like me work from home and also in office you can do work at anywhere)</span>
+        <span>MEDICAL REPORTING SKILL • PROFESSIONAL TRAINING</span>
         <strong>Professional skills for healthcare documentation</strong>
         <small>Medical-reporting · Medical-Discharge summary-maker· Medical-Coding</small>
       </div>
