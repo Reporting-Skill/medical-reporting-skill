@@ -588,42 +588,54 @@ textarea { min-height: 150px; }
 
 
 
-/* YOUTUBE FLOATING BUTTON */
 
-.youtube-float {
-    position: fixed;
-    right: 25px;
-    bottom: 310px;
-    width: 68px;
-    height: 68px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: linear-gradient(145deg, #ff3333, #cc0000);
-    border: 2px solid #ffffff;
-    border-radius: 50%;
-    box-shadow: 0 5px 22px rgba(255, 0, 0, .4);
-    z-index: 99999;
-    text-decoration: none;
-    transition: all .3s ease;
+/* YOUTUBE BUTTON - SAME SIZE AS OTHER FLOATING BUTTONS */
+
+.floating .float.youtube {
+    width: 68px !important;
+    height: 68px !important;
+    min-width: 68px !important;
+    min-height: 68px !important;
+    flex-shrink: 0 !important;
+    box-sizing: border-box !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 0 !important;
+    border-radius: 50% !important;
+
+    background: linear-gradient(145deg, #ff3333, #cc0000) !important;
+    color: #ffffff !important;
+
+    border: 2px solid #ffffff !important;
+    box-shadow: 0 5px 20px rgba(255,0,0,.35) !important;
 }
 
-.youtube-float:hover {
-    transform: scale(1.12);
-    background: #e60000;
-    box-shadow: 0 8px 28px rgba(255, 0, 0, .55);
+.floating .float.youtube svg {
+    width: 32px !important;
+    height: 32px !important;
+    display: block !important;
+    fill: #ffffff !important;
+    stroke: none !important;
+}
+
+.floating .float.youtube:hover {
+    transform: scale(1.08);
+    background: #e60000 !important;
 }
 
 @media (max-width: 600px) {
-    .youtube-float {
-        right: 15px;
-        bottom: 285px;
-        width: 56px;
-        height: 56px;
+    .floating .float.youtube {
+        width: 56px !important;
+        height: 56px !important;
+        min-width: 56px !important;
+        min-height: 56px !important;
     }
 
-    .youtube-float svg {
-        width: 27px;
-        height: 27px;
+    .floating .float.youtube svg {
+        width: 27px !important;
+        height: 27px !important;
     }
 }
