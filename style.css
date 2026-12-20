@@ -651,3 +651,24 @@ textarea { min-height: 150px; }
         font-size: 10px !important;
     }
 }
+
+
+/* FIX: CONTROL WORKPLACE MASTHEAD IMAGE SIZE */
+
+.workplace-masthead {
+    position: relative !important;
+    width: 100% !important;
+    height: 380px !important;
+    max-height: 380px !important;
+    overflow: hidden !important;
+}
+
+.workplace-masthead > img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+    position: absolute !important;
+    inset: 0 !important;
+}
