@@ -131,3 +131,36 @@ if (mastheadImg) {
 }
 
 const img=document.getElementById('slide-image');if(img){const photos=window.workPhotos||[];let i=0,paused=false,timer=null;const title=document.getElementById('slide-title'),desc=document.getElementById('slide-desc'),counter=document.getElementById('counter'),bar=document.getElementById('progress'),toggle=document.getElementById('toggle');const show=n=>{if(!photos.length)return;i=(n+photos.length)%photos.length;const p=photos[i];img.classList.add('fade');img.onload=()=>requestAnimationFrame(()=>requestAnimationFrame(()=>img.classList.remove('fade')));img.onerror=()=>{img.classList.remove('fade');};img.src=p.local;title.textContent=p.title;desc.textContent=p.description;counter.textContent=String(i+1).padStart(2,'0')+' / '+photos.length;bar.style.width=((i+1)/photos.length*100)+'%'};const stop=()=>{if(timer)clearInterval(timer);timer=null};const play=()=>{stop();if(!paused)timer=setInterval(()=>show(i+1),5000)};document.getElementById('prev').addEventListener('click',()=>{show(i-1);play()});document.getElementById('next').addEventListener('click',()=>{show(i+1);play()});toggle.addEventListener('click',()=>{paused=!paused;toggle.textContent=paused?'▶ Play':'Ⅱ Pause';play()});document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){show(i+1);play()}if(e.key==='ArrowLeft'){show(i-1);play()}if(e.key===' '&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();paused=!paused;toggle.textContent=paused?'▶ Play':'Ⅱ Pause';play()}});show(0);play();}
+
+
+
+
+/* FLOATING YOUTUBE BUTTON - ALL WEBSITE PAGES */
+
+(function () {
+
+    if (document.querySelector(".youtube-float")) return;
+
+    const youtubeButton = document.createElement("a");
+
+    youtubeButton.href = "YOUR_YOUTUBE_CHANNEL_LINK";
+    youtubeButton.className = "youtube-float";
+    youtubeButton.target = "_blank";
+    youtubeButton.rel = "noopener noreferrer";
+    youtubeButton.title = "Visit Our YouTube Channel";
+    youtubeButton.setAttribute("aria-label", "Visit our YouTube channel");
+
+    youtubeButton.innerHTML = `
+        <svg viewBox="0 0 24 24" width="32" height="32"
+             fill="white" aria-hidden="true">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2
+            31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8
+            3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5
+            a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12
+            a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/>
+        </svg>
+    `;
+
+    document.body.appendChild(youtubeButton);
+
+})();
