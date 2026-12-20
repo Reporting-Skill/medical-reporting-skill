@@ -153,6 +153,19 @@ document.getElementById('footer').innerHTML=`
     <span>Email</span>
   </a>
 
+
+  <a class="float youtube"
+     href="https://www.youtube.com/@ReportingSkill"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Visit our YouTube channel">
+     <svg viewBox="0 0 24 24" aria-hidden="true">
+       <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2A31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/>
+     </svg>
+     <span>YouTube</span>
+  </a>
+  
+
 </aside>`;
 
 const menu=document.getElementById('menu'),navEl=document.getElementById('nav');menu.addEventListener('click',()=>{let o=navEl.classList.toggle('open');menu.setAttribute('aria-expanded',String(o));menu.textContent=o?'×':'☰'});
@@ -198,32 +211,3 @@ const img=document.getElementById('slide-image');if(img){const photos=window.wor
 
 
 
-/* FLOATING YOUTUBE BUTTON - ALL WEBSITE PAGES */
-
-(function () {
-
-    if (document.querySelector(".youtube-float")) return;
-
-    const youtubeButton = document.createElement("a");
-
-    youtubeButton.href = "https://www.youtube.com/@ReportingSkill";
-    youtubeButton.className = "youtube-float";
-    youtubeButton.target = "_blank";
-    youtubeButton.rel = "noopener noreferrer";
-    youtubeButton.title = "Visit Our YouTube Channel";
-    youtubeButton.setAttribute("aria-label", "Visit our YouTube channel");
-
-    youtubeButton.innerHTML = `
-        <svg viewBox="0 0 24 24" width="32" height="32"
-             fill="white" aria-hidden="true">
-            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2
-            31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8
-            3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5
-            a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12
-            a31 31 0 0 0-.5-5.8ZM9.6 15.7V8.3l6.3 3.7-6.3 3.7Z"/>
-        </svg>
-    `;
-
-    document.body.appendChild(youtubeButton);
-
-})();
