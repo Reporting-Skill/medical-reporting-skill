@@ -19,6 +19,7 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
       <div class="masthead-overlay"></div>
       <div class="masthead-copy">
         <span>MEDICAL REPORTING SKILL & Do work like me work at home• PROFESSIONAL TRAINING</span>
+        <a href="https://www.youtube.com/@YOURCHANNEL" target="_blank" rel="noopener noreferrer" style="color:#ff3333;font-weight:700;">▶ Visit Our YouTube Channel</a>
         <strong>Professional skills for healthcare documentation</strong>
         <small>Medical-reporting · Medical-Discharge summary-maker· Medical-Coding</small>
       </div>
