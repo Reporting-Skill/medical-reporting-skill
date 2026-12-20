@@ -27,9 +27,7 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
 }
 
 
-<span class="masthead-caption">Real workplace stock photography</span>
-    </section>`);
-}
+
 
 
 /* YOUTUBE CHANNEL BANNER - SHOW ON EVERY PAGE */
