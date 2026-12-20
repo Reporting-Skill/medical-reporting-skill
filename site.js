@@ -166,7 +166,18 @@ document.getElementById('footer').innerHTML=`
 
 </aside>`;
 
-const menu=document.getElementById('menu'),navEl=document.getElementById('nav');menu.addEventListener('click',()=>{let o=navEl.classList.toggle('open');menu.setAttribute('aria-expanded',String(o));menu.textContent=o?'×':'☰'});
+const menu = document.getElementById('menu');
+const navEl = document.getElementById('nav');
+
+if (menu && navEl) {
+    menu.addEventListener('click', () => {
+        const open = navEl.classList.toggle('open');
+        menu.setAttribute('aria-expanded', String(open));
+        menu.textContent = open ? '×' : '☰';
+    });
+}
+
+
 const courses=[['Medical Reporting','Structured medical reports, diagnostic documentation and discharge summaries.'],['Medical Coding','Introduction to diagnosis and procedure coding concepts.'],['Medical Data Executive','Healthcare Documenting, terminology and accurate documentation.'],['Medical Summarizer','Organising health records into concise structured summaries.'],['Medical Writing','Clear healthcare content and professional medical documents.'],['Hospital Documentation','Patient histories, records and discharge-summary workflows.']];
 const grid = document.getElementById('course-cards');
 
