@@ -679,26 +679,29 @@ textarea { min-height: 150px; }
 
 
 
-/* YOUTUBE LINK BELOW THE RED MASTHEAD LINE */
 
-.workplace-masthead .masthead-youtube-link {
-    display: block;
-    width: fit-content;
-    max-width: 100%;
-    margin: 9px 0 12px;
-    color: #ff4545 !important;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    line-height: 1.5;
-    position: relative;
-    z-index: 5;
+
+
+/* FINAL YOUTUBE LINK COLOR FIX */
+
+.workplace-masthead .masthead-copy a.masthead-youtube-link,
+.workplace-masthead .masthead-copy a.masthead-youtube-link:link,
+.workplace-masthead .masthead-copy a.masthead-youtube-link:visited {
+    display: block !important;
+    width: fit-content !important;
+    color: #ff3333 !important;
+    -webkit-text-fill-color: #ff3333 !important;
+    font-size: 14px !important;
+    font-weight: 900 !important;
+    text-decoration: underline !important;
+    text-decoration-color: #ff3333 !important;
+    margin: 8px 0 12px !important;
+    position: relative !important;
+    z-index: 20 !important;
 }
 
-.workplace-masthead .masthead-youtube-link:hover {
+.workplace-masthead .masthead-copy a.masthead-youtube-link:hover {
     color: #ffffff !important;
-    text-decoration: underline;
+    -webkit-text-fill-color: #ffffff !important;
+    text-decoration-color: #ffffff !important;
 }
-
-
