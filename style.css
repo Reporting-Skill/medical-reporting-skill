@@ -675,3 +675,30 @@ textarea { min-height: 150px; }
 
 
 
+
+
+
+
+/* YOUTUBE LINK BELOW THE RED MASTHEAD LINE */
+
+.workplace-masthead .masthead-youtube-link {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 9px 0 12px;
+    color: #ff4545 !important;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    line-height: 1.5;
+    position: relative;
+    z-index: 5;
+}
+
+.workplace-masthead .masthead-youtube-link:hover {
+    color: #ffffff !important;
+    text-decoration: underline;
+}
+
+
