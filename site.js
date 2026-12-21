@@ -22,12 +22,15 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
 <div class="masthead-copy">
   <span>MEDICAL REPORTING SKILL & Do work like me work at home • PROFESSIONAL TRAINING</span>
 
-  <a class="masthead-youtube-link"
-     href="https://www.youtube.com/@ReportingSkill"
-     target="_blank"
-     rel="noopener noreferrer">
-     ▶ WATCH MY REAL WORK-FROM-HOME ACTIVITIES ON YOUTUBE
-  </a>
+  
+<a class="masthead-youtube-link"
+   href="https://www.youtube.com/@ReportingSkill"
+   target="_blank"
+   rel="noopener noreferrer"
+   style="font-size:24px !important; font-weight:900 !important; color:#ff3333 !important; -webkit-text-fill-color:#ff3333 !important;">
+   ▶ WATCH MY REAL WORK-FROM-HOME ACTIVITIES ON YOUTUBE
+</a>
+
 
   <strong>Professional skills for healthcare documentation</strong>
 
