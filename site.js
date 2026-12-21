@@ -18,6 +18,7 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
       <img id="masthead-photo" alt="Healthcare documentation professional working at a computer">
       <div class="masthead-overlay"></div>
       
+
 <div class="masthead-copy">
   <span>MEDICAL REPORTING SKILL & Do work like me work at home • PROFESSIONAL TRAINING</span>
 
@@ -25,10 +26,11 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
      href="https://www.youtube.com/@ReportingSkill"
      target="_blank"
      rel="noopener noreferrer">
-     ▶ Watch my real work-from-home activities on YouTube
+     ▶ WATCH MY REAL WORK-FROM-HOME ACTIVITIES ON YOUTUBE
   </a>
 
   <strong>Professional skills for healthcare documentation</strong>
+
   <small>Medical-reporting · Medical-Discharge summary-maker · Medical-Coding</small>
 </div>
 
