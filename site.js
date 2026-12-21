@@ -32,7 +32,7 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
   <small>Medical-reporting · Medical-Discharge summary-maker · Medical-Coding</small>
 </div>
 
-      <span class="masthead-caption">Real workplace stock photography</span>
+      <span class="masthead-caption">Take skill from me and do work anywhere - First take then Pay</span>
     </section>`);
 }
 
