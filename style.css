@@ -718,3 +718,26 @@ textarea { min-height: 150px; }
         line-height: 1.5 !important;
     }
 }
+
+
+
+
+.workplace-masthead .masthead-copy a.masthead-youtube-link {
+    display: block !important;
+    font-size: 24px !important;
+    font-weight: 900 !important;
+    line-height: 1.5 !important;
+    letter-spacing: 0.5px !important;
+    color: #ff3333 !important;
+    -webkit-text-fill-color: #ff3333 !important;
+    text-decoration: underline !important;
+    text-underline-offset: 5px !important;
+    margin: 12px 0 18px !important;
+    text-shadow: 0 2px 8px #000 !important;
+}
+
+@media (max-width: 760px) {
+    .workplace-masthead .masthead-copy a.masthead-youtube-link {
+        font-size: 18px !important;
+    }
+}
