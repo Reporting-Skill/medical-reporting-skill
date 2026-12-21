@@ -17,11 +17,21 @@ if (headerHost && !document.getElementById('workplace-masthead')) {
     <section class="workplace-masthead" id="workplace-masthead" aria-label="Healthcare documentation workplace photos">
       <img id="masthead-photo" alt="Healthcare documentation professional working at a computer">
       <div class="masthead-overlay"></div>
-      <div class="masthead-copy">
-        <span>MEDICAL REPORTING SKILL & Do work like me work at home• PROFESSIONAL TRAINING</span>
-        <strong>Professional skills for healthcare documentation</strong>
-        <small>Medical-reporting · Medical-Discharge summary-maker· Medical-Coding</small>
-      </div>
+      
+<div class="masthead-copy">
+  <span>MEDICAL REPORTING SKILL & Do work like me work at home • PROFESSIONAL TRAINING</span>
+
+  <a class="masthead-youtube-link"
+     href="https://www.youtube.com/@ReportingSkill"
+     target="_blank"
+     rel="noopener noreferrer">
+     ▶ Watch my real work-from-home activities on YouTube
+  </a>
+
+  <strong>Professional skills for healthcare documentation</strong>
+  <small>Medical-reporting · Medical-Discharge summary-maker · Medical-Coding</small>
+</div>
+
       <span class="masthead-caption">Real workplace stock photography</span>
     </section>`);
 }
